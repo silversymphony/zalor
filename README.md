@@ -6,9 +6,11 @@ Tải tệp `.apk` ở mục [Releases](../../releases/latest).
 
 ## Cài đặt
 
-1. Trên điện thoại, mở trang Releases bằng trình duyệt đã đăng nhập GitHub, rồi bấm vào tệp `.apk`.
+1. Trên điện thoại, mở trang Releases rồi bấm vào tệp `.apk`.
 2. Mở tệp vừa tải. Nếu Android hỏi, cho phép trình duyệt cài ứng dụng từ nguồn này.
 3. Mở Zalor và quét mã QR bằng ứng dụng Zalo trên một điện thoại khác.
+
+Từ bản 0.2.4, Zalor tự tìm bản mới: Cài đặt → **Cập nhật ứng dụng**. Các bản sau không phải tải tay nữa.
 
 Cần Android 10 trở lên, máy 64-bit, Android System WebView 91 trở lên.
 
