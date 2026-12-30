@@ -20,7 +20,9 @@ Cần Android 10 trở lên, máy 64-bit, Android System WebView 91 trở lên.
 2. Mở Zalor. Bản này chưa có chứng chỉ của Apple nên macOS có thể chặn lần đầu. Khi đó vào Cài đặt hệ thống → Quyền riêng tư & Bảo mật → **Vẫn mở**.
 3. Đã đăng nhập trên điện thoại thì bấm **Lấy đăng nhập từ máy khác**, đừng quét mã QR mới.
 
-Cần chip Apple (M1 trở lên) và macOS 13 trở lên. Bản mới phải tải và cài lại bằng tay.
+Từ bản 0.3.7, Zalor tự cập nhật: Cài đặt → **Cập nhật ứng dụng** → **Tải và cài**. Các bản sau không phải tải tay nữa.
+
+Cần chip Apple (M1 trở lên) và macOS 13 trở lên.
 
 ## Dùng chung một đăng nhập trên hai máy
 
